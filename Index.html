@@ -1,0 +1,2215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SIT Institute - Premium Computer Education in Bara, Prayagraj. Offering ADCA, O Level, CCC, BCC, Tally Prime, DCA, Typing, Web Development & Programming courses with placement assistance.">
+    <meta name="keywords" content="SIT Institute, Computer Courses, ADCA, O Level, CCC, BCC, Tally Prime, DCA, Typing, Web Development, Programming, Bara, Prayagraj, Uttar Pradesh">
+    <meta name="author" content="SIT Institute">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="SIT Institute - Best Computer Training Center in Prayagraj">
+    <meta property="og:description" content="Join SIT Institute for professional computer courses. ADCA, O Level, CCC, Tally Prime, Web Development & more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sitinstitute.com">
+    <title>SIT Institute | Best Computer Training Center in Bara, Prayagraj</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <style>
+        /* ============================================
+             CSS VARIABLES & ROOT STYLES
+             ============================================ */
+        :root {
+            --primary-cyan: #00E5FF;
+            --cyan-glow: #00FFFF;
+            --deep-blue: #0A192F;
+            --dark-bg: #111827;
+            --white: #FFFFFF;
+            --card-bg: rgba(17, 24, 39, 0.7);
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(0, 229, 255, 0.2);
+            --text-primary: #FFFFFF;
+            --text-secondary: #b0b8c4;
+            --gradient-cyan: linear-gradient(135deg, #00E5FF, #00FFFF);
+            --gradient-dark: linear-gradient(135deg, #0A192F, #111827);
+            --neon-shadow: 0 0 20px rgba(0, 229, 255, 0.3), 0 0 40px rgba(0, 229, 255, 0.15);
+            --neon-shadow-strong: 0 0 30px rgba(0, 229, 255, 0.5), 0 0 60px rgba(0, 229, 255, 0.25), 0 0 90px rgba(0, 229, 255, 0.1);
+            --transition-fast: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-medium: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-radius-lg: 20px;
+            --border-radius-md: 12px;
+        }
+
+        /* Light Mode Variables */
+        .light-mode {
+            --deep-blue: #f0f4f8;
+            --dark-bg: #ffffff;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --glass-bg: rgba(255, 255, 255, 0.6);
+            --glass-border: rgba(0, 150, 180, 0.3);
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a5568;
+            --gradient-dark: linear-gradient(135deg, #e8f4f8, #ffffff);
+        }
+        .light-mode body {
+            color: #1a1a2e;
+        }
+        .light-mode .navbar {
+            background: rgba(255, 255, 255, 0.85) !important;
+            backdrop-filter: blur(20px);
+        }
+        .light-mode .nav-link {
+            color: #1a1a2e !important;
+        }
+        .light-mode .section-title,
+        .light-mode h1,
+        .light-mode h2,
+        .light-mode h3,
+        .light-mode h4,
+        .light-mode h5 {
+            color: #1a1a2e;
+        }
+        .light-mode .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(0, 150, 180, 0.25);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+        }
+        .light-mode .footer {
+            background: #1a1a2e !important;
+            color: #e0e0e0;
+        }
+
+        /* ============================================
+             GLOBAL STYLES
+             ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--deep-blue);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            line-height: 1.7;
+            transition: background var(--transition-medium), color var(--transition-medium);
+            cursor: none;
+        }
+
+        /* Custom Cursor */
+        .cursor-dot {
+            width: 10px;
+            height: 10px;
+            background: var(--primary-cyan);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 99999;
+            transition: transform 0.1s ease;
+            box-shadow: 0 0 15px var(--cyan-glow), 0 0 30px var(--primary-cyan);
+        }
+        .cursor-outline {
+            width: 36px;
+            height: 36px;
+            border: 2px solid var(--primary-cyan);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 99998;
+            transition: transform 0.25s ease, border-color 0.3s;
+            box-shadow: 0 0 12px rgba(0, 229, 255, 0.4);
+        }
+        .cursor-hover {
+            transform: scale(1.6);
+            border-color: var(--cyan-glow);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.7);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--dark-bg);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-cyan);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+        }
+
+        /* Selection */
+        ::selection {
+            background: var(--primary-cyan);
+            color: #0A192F;
+        }
+
+        /* ============================================
+             LOADING ANIMATION
+             ============================================ */
+        #loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #0A192F;
+            z-index: 100000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
+        }
+        #loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .loader-ring {
+            width: 80px;
+            height: 80px;
+            border: 4px solid transparent;
+            border-top: 4px solid var(--primary-cyan);
+            border-right: 4px solid var(--cyan-glow);
+            border-radius: 50%;
+            animation: spinLoader 0.8s linear infinite;
+            box-shadow: var(--neon-shadow-strong);
+        }
+        .loader-inner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid transparent;
+            border-bottom: 3px solid var(--cyan-glow);
+            border-left: 3px solid var(--primary-cyan);
+            border-radius: 50%;
+            animation: spinLoader 1.2s linear infinite reverse;
+            position: absolute;
+        }
+        @keyframes spinLoader {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .loader-text {
+            position: absolute;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: var(--primary-cyan);
+            animation: pulseLoader 1.5s ease-in-out infinite;
+        }
+        @keyframes pulseLoader {
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* ============================================
+             PARTICLES BACKGROUND
+             ============================================ */
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* ============================================
+             NAVIGATION
+             ============================================ */
+        .navbar {
+            background: rgba(10, 25, 47, 0.85);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 12px 0;
+            transition: all var(--transition-fast);
+            z-index: 1000;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+        .navbar.scrolled {
+            background: rgba(10, 25, 47, 0.95);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(0, 229, 255, 0.35);
+        }
+        .navbar-brand {
+            font-weight: 800;
+            font-size: 1.8rem;
+            color: var(--primary-cyan) !important;
+            letter-spacing: 2px;
+            text-shadow: 0 0 20px rgba(0, 229, 255, 0.6);
+            position: relative;
+        }
+        .navbar-brand span {
+            color: var(--white);
+            font-weight: 400;
+        }
+        .nav-link {
+            color: var(--text-primary) !important;
+            font-weight: 500;
+            margin: 0 6px;
+            position: relative;
+            transition: var(--transition-fast);
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%) scaleX(0);
+            width: 60%;
+            height: 2px;
+            background: var(--gradient-cyan);
+            border-radius: 10px;
+            transition: transform var(--transition-fast);
+            box-shadow: 0 0 10px var(--primary-cyan);
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            transform: translateX(-50%) scaleX(1);
+        }
+        .nav-link:hover {
+            color: var(--primary-cyan) !important;
+        }
+        .navbar-toggler {
+            border: 1px solid var(--glass-border) !important;
+            color: var(--primary-cyan) !important;
+            padding: 6px 10px;
+        }
+        .navbar-toggler:focus {
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.5) !important;
+        }
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 229, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+        }
+
+        /* Mode Toggle */
+        .mode-toggle {
+            background: transparent;
+            border: 1px solid var(--glass-border);
+            color: var(--primary-cyan);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 10px;
+        }
+        .mode-toggle:hover {
+            box-shadow: var(--neon-shadow);
+            background: rgba(0, 229, 255, 0.1);
+        }
+
+        /* ============================================
+             HERO SECTION
+             ============================================ */
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+            padding-top: 80px;
+            overflow: hidden;
+        }
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+            position: relative;
+        }
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 22px;
+            background: rgba(0, 229, 255, 0.1);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            color: var(--primary-cyan);
+            font-weight: 500;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 0.8s ease;
+        }
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #00E5FF 50%, #00FFFF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 0.8s ease;
+        }
+        .typing-text {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            color: var(--primary-cyan);
+            font-weight: 500;
+            margin-bottom: 10px;
+            min-height: 45px;
+            animation: fadeInUp 1s ease;
+        }
+        .typing-cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.4em;
+            background: var(--cyan-glow);
+            margin-left: 4px;
+            animation: blink 0.8s infinite;
+            vertical-align: middle;
+            box-shadow: 0 0 8px var(--cyan-glow);
+        }
+        @keyframes blink {
+            0%,
+            100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0;
+            }
+        }
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 650px;
+            margin: 0 auto 30px;
+            animation: fadeInUp 1.1s ease;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            animation: fadeInUp 1.2s ease;
+        }
+        .btn-neon {
+            padding: 14px 35px;
+            background: var(--gradient-cyan);
+            color: #0A192F;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            box-shadow: var(--neon-shadow);
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-neon:hover {
+            box-shadow: var(--neon-shadow-strong);
+            transform: translateY(-3px);
+            color: #0A192F;
+        }
+        .btn-outline-neon {
+            padding: 14px 35px;
+            background: transparent;
+            color: var(--primary-cyan);
+            font-weight: 700;
+            border: 2px solid var(--primary-cyan);
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+        }
+        .btn-outline-neon:hover {
+            background: rgba(0, 229, 255, 0.1);
+            box-shadow: var(--neon-shadow);
+            transform: translateY(-3px);
+            color: var(--cyan-glow);
+        }
+
+        /* Floating 3D Shapes */
+        .floating-shape {
+            position: absolute;
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .shape-1 {
+            width: 300px;
+            height: 300px;
+            background: var(--primary-cyan);
+            top: 10%;
+            left: -5%;
+            animation: floatShape 8s ease-in-out infinite;
+        }
+        .shape-2 {
+            width: 200px;
+            height: 200px;
+            background: var(--cyan-glow);
+            bottom: 15%;
+            right: -3%;
+            animation: floatShape 10s ease-in-out infinite reverse;
+            border-radius: 60% 40% 50% 50% / 50% 60% 40% 50%;
+        }
+        .shape-3 {
+            width: 150px;
+            height: 150px;
+            background: #00bcd4;
+            top: 50%;
+            right: 10%;
+            animation: floatShape 7s ease-in-out infinite;
+            border-radius: 40% 60% 30% 70% / 60% 30% 70% 40%;
+        }
+        @keyframes floatShape {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg) scale(1);
+            }
+            25% {
+                transform: translateY(-40px) rotate(90deg) scale(1.1);
+            }
+            50% {
+                transform: translateY(-20px) rotate(180deg) scale(0.95);
+            }
+            75% {
+                transform: translateY(-50px) rotate(270deg) scale(1.05);
+            }
+        }
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============================================
+             SECTION STYLES
+             ============================================ */
+        section {
+            position: relative;
+            z-index: 1;
+            padding: 90px 0;
+        }
+        .section-title {
+            font-weight: 800;
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .section-title span {
+            background: var(--gradient-cyan);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .section-subtitle {
+            color: var(--text-secondary);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px;
+            font-size: 1rem;
+        }
+        .section-divider {
+            width: 80px;
+            height: 3px;
+            background: var(--gradient-cyan);
+            border-radius: 10px;
+            margin: 0 auto 20px;
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.6);
+        }
+
+        /* Glass Card */
+        .glass-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-lg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 30px;
+            transition: var(--transition-medium);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            height: 100%;
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 229, 255, 0.5);
+            box-shadow: var(--neon-shadow), 0 8px 40px rgba(0, 0, 0, 0.3);
+            transform: translateY(-8px);
+        }
+
+        /* ============================================
+             ABOUT SECTION
+             ============================================ */
+        .about-icon-box {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(0, 229, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--primary-cyan);
+            margin-bottom: 15px;
+            border: 1px solid var(--glass-border);
+            transition: var(--transition-fast);
+        }
+        .glass-card:hover .about-icon-box {
+            box-shadow: var(--neon-shadow);
+            background: rgba(0, 229, 255, 0.2);
+        }
+
+        /* ============================================
+             COURSES SECTION
+             ============================================ */
+        .course-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-lg);
+            padding: 28px 22px;
+            text-align: center;
+            transition: var(--transition-medium);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        .course-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(0, 229, 255, 0.05) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity var(--transition-medium);
+            pointer-events: none;
+        }
+        .course-card:hover::before {
+            opacity: 1;
+        }
+        .course-card:hover {
+            border-color: rgba(0, 229, 255, 0.6);
+            box-shadow: var(--neon-shadow), 0 12px 40px rgba(0, 0, 0, 0.3);
+            transform: translateY(-10px);
+        }
+        .course-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: rgba(0, 229, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-cyan);
+            margin: 0 auto 18px;
+            border: 1px solid var(--glass-border);
+            transition: var(--transition-fast);
+        }
+        .course-card:hover .course-icon {
+            box-shadow: var(--neon-shadow);
+            background: rgba(0, 229, 255, 0.18);
+            transform: scale(1.08);
+        }
+        .course-duration {
+            display: inline-block;
+            padding: 5px 14px;
+            background: rgba(0, 229, 255, 0.08);
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--primary-cyan);
+            border: 1px solid var(--glass-border);
+            margin-bottom: 10px;
+        }
+        .course-fees {
+            font-weight: 700;
+            color: var(--cyan-glow);
+            font-size: 1.2rem;
+            margin: 8px 0;
+        }
+
+        /* ============================================
+             FEATURES SECTION
+             ============================================ */
+        .feature-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-md);
+            padding: 25px 20px;
+            text-align: center;
+            transition: var(--transition-medium);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            height: 100%;
+        }
+        .feature-card:hover {
+            border-color: rgba(0, 229, 255, 0.5);
+            box-shadow: var(--neon-shadow);
+            transform: translateY(-6px);
+        }
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-cyan);
+            margin-bottom: 12px;
+            transition: var(--transition-fast);
+            display: inline-block;
+        }
+        .feature-card:hover .feature-icon {
+            text-shadow: var(--neon-shadow-strong);
+            transform: scale(1.15);
+        }
+
+        /* ============================================
+             COUNTER STATISTICS
+             ============================================ */
+        .counter-section {
+            background: rgba(10, 25, 47, 0.6);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .counter-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-cyan);
+            text-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+        }
+        .counter-label {
+            color: var(--text-secondary);
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        /* ============================================
+             GALLERY SECTION
+             ============================================ */
+        .gallery-item {
+            position: relative;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            cursor: pointer;
+            border: 2px solid var(--glass-border);
+            transition: var(--transition-medium);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: var(--transition-medium);
+            display: block;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-item:hover {
+            border-color: var(--primary-cyan);
+            box-shadow: var(--neon-shadow);
+        }
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 229, 255, 0.25);
+            opacity: 0;
+            transition: var(--transition-medium);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #fff;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox.active {
+            display: flex;
+        }
+        .lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            border-radius: 10px;
+            border: 2px solid var(--primary-cyan);
+            box-shadow: var(--neon-shadow-strong);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            font-size: 2.5rem;
+            color: #fff;
+            cursor: pointer;
+            z-index: 10;
+            transition: var(--transition-fast);
+        }
+        .lightbox-close:hover {
+            color: var(--primary-cyan);
+        }
+
+        /* ============================================
+             TESTIMONIALS
+             ============================================ */
+        .testimonial-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-lg);
+            padding: 30px;
+            backdrop-filter: blur(15px);
+            text-align: center;
+            transition: var(--transition-medium);
+        }
+        .testimonial-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 3px solid var(--primary-cyan);
+            margin: 0 auto 15px;
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+            background: #1a3a5c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-cyan);
+            font-weight: 700;
+        }
+        .testimonial-stars {
+            color: #ffc107;
+            margin: 8px 0;
+        }
+
+        /* ============================================
+             FAQ ACCORDION
+             ============================================ */
+        .accordion-item {
+            background: var(--card-bg) !important;
+            border: 1px solid var(--glass-border) !important;
+            margin-bottom: 10px;
+            border-radius: var(--border-radius-md) !important;
+            overflow: hidden;
+        }
+        .accordion-button {
+            background: transparent !important;
+            color: var(--text-primary) !important;
+            font-weight: 600;
+            box-shadow: none !important;
+            padding: 18px 20px;
+        }
+        .accordion-button:not(.collapsed) {
+            color: var(--primary-cyan) !important;
+            background: rgba(0, 229, 255, 0.05) !important;
+        }
+        .accordion-button::after {
+            filter: invert(70%) sepia(90%) saturate(1000%) hue-rotate(160deg);
+        }
+        .accordion-body {
+            color: var(--text-secondary);
+            background: rgba(0, 0, 0, 0.2);
+            padding: 18px 20px;
+        }
+
+        /* ============================================
+             CONTACT SECTION
+             ============================================ */
+        .contact-form input,
+        .contact-form textarea {
+            background: rgba(17, 24, 39, 0.7);
+            border: 1px solid var(--glass-border);
+            color: var(--text-primary);
+            border-radius: 10px;
+            padding: 14px 18px;
+            transition: var(--transition-fast);
+            width: 100%;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-cyan);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+            background: rgba(20, 30, 50, 0.8);
+        }
+        .contact-form label {
+            color: var(--text-secondary);
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+        .contact-info-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(0, 229, 255, 0.1);
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-cyan);
+            flex-shrink: 0;
+            font-size: 1.1rem;
+        }
+
+        /* ============================================
+             WHATSAPP FLOATING BUTTON
+             ============================================ */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 25px;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #fff;
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.5);
+            animation: bounceWhatsapp 2s ease-in-out infinite;
+            transition: var(--transition-fast);
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: #fff;
+            box-shadow: 0 8px 35px rgba(37, 211, 102, 0.7);
+        }
+        @keyframes bounceWhatsapp {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        /* ============================================
+             BACK TO TOP BUTTON
+             ============================================ */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 25px;
+            z-index: 998;
+            width: 45px;
+            height: 45px;
+            background: var(--primary-cyan);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0A192F;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-fast);
+            box-shadow: var(--neon-shadow);
+            border: none;
+        }
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        .back-to-top:hover {
+            box-shadow: var(--neon-shadow-strong);
+            transform: translateY(-5px);
+        }
+
+        /* ============================================
+             ADMISSION POPUP
+             ============================================ */
+        .popup-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-medium);
+        }
+        .popup-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .popup-box {
+            background: var(--dark-bg);
+            border: 2px solid var(--primary-cyan);
+            border-radius: var(--border-radius-lg);
+            padding: 35px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: var(--neon-shadow-strong);
+            position: relative;
+            backdrop-filter: blur(20px);
+        }
+        .popup-close {
+            position: absolute;
+            top: 12px;
+            right: 18px;
+            font-size: 1.8rem;
+            color: var(--primary-cyan);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        /* ============================================
+             FOOTER
+             ============================================ */
+        .footer {
+            background: #060f1d;
+            border-top: 1px solid var(--glass-border);
+            padding: 50px 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+        .footer a:hover {
+            color: var(--primary-cyan);
+        }
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid var(--glass-border);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 5px;
+            transition: var(--transition-fast);
+            color: var(--text-secondary);
+        }
+        .footer-social a:hover {
+            border-color: var(--primary-cyan);
+            color: var(--primary-cyan);
+            box-shadow: var(--neon-shadow);
+        }
+
+        /* ============================================
+             RESPONSIVE STYLES
+             ============================================ */
+        @media (max-width: 991px) {
+            .navbar-collapse {
+                background: rgba(10, 25, 47, 0.98);
+                backdrop-filter: blur(30px);
+                border-radius: 15px;
+                padding: 20px;
+                border: 1px solid var(--glass-border);
+                margin-top: 10px;
+            }
+            .nav-link {
+                padding: 10px 0 !important;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            section {
+                padding: 60px 0;
+            }
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .counter-value {
+                font-size: 2.2rem;
+            }
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                right: 15px;
+            }
+            .back-to-top {
+                width: 38px;
+                height: 38px;
+                bottom: 85px;
+                right: 15px;
+            }
+            .gallery-item img {
+                height: 180px;
+            }
+        }
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            .btn-neon,
+            .btn-outline-neon {
+                padding: 10px 22px;
+                font-size: 0.75rem;
+                letter-spacing: 0.5px;
+            }
+            .glass-card,
+            .course-card,
+            .feature-card {
+                padding: 18px 14px;
+            }
+            .section-title {
+                font-size: 1.5rem;
+            }
+            .popup-box {
+                padding: 20px;
+            }
+            .cursor-dot,
+            .cursor-outline {
+                display: none;
+            }
+            body {
+                cursor: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================
+    LOADING SCREEN
+    ============================================ -->
+    <div id="loading-screen">
+        <div class="loader-ring"></div>
+        <div class="loader-inner"></div>
+        <span class="loader-text">SIT</span>
+    </div>
+
+    <!-- ============================================
+    PARTICLES BACKGROUND
+    ============================================ -->
+    <div id="particles-js"></div>
+
+    <!-- ============================================
+    CUSTOM CURSOR
+    ============================================ -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- ============================================
+    NAVIGATION
+    ============================================ -->
+    <nav class="navbar navbar-expand-lg" id="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">SIT<span> Institute</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item">
+                        <button class="mode-toggle" id="modeToggle" aria-label="Toggle dark/light mode">
+                            <i class="fas fa-moon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+    HERO SECTION
+    ============================================ -->
+    <section class="hero-section" id="home">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-aos="fade-down">🌟 Premier Computer Education</div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                SIT Institute
+            </h1>
+            <div class="typing-text" data-aos="fade-up" data-aos-delay="200">
+                <span id="typingSpan"></span><span class="typing-cursor"></span>
+            </div>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+                Empowering students with cutting-edge computer skills. Located in Bara, Prayagraj — we offer professional courses with practical training and 100% placement assistance.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                <a href="#courses" class="btn-neon">Explore Courses</a>
+                <a href="#contact" class="btn-outline-neon">Get In Touch</a>
+                <button class="btn-outline-neon" onclick="openAdmissionPopup()">Admission Enquiry</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    ABOUT SECTION
+    ============================================ -->
+    <section id="about">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">About <span>SIT Institute</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Your trusted partner in computer education since inception. We bridge the gap between ambition and achievement.
+            </p>
+            <div class="row g-4 mt-3">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+                    <div class="glass-card">
+                        <h4 class="mb-3">📖 Our Story</h4>
+                        <p style="color:var(--text-secondary);">
+                            SIT Institute, located in <strong>Gondlapur Chhiri, Bara, Prayagraj</strong>, is a leading computer training center dedicated to providing quality IT education. We believe in hands-on learning and industry-relevant curriculum to prepare students for the digital world.
+                        </p>
+                        <p style="color:var(--text-secondary);">
+                            With years of experience and hundreds of successful students, we take pride in our state-of-the-art smart classrooms, experienced faculty, and affordable fee structure.
+                        </p>
+                        <button class="btn-neon mt-3" onclick="downloadBrochure()">
+                            <i class="fas fa-download me-2"></i>Download Brochure
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="glass-card text-center">
+                                <div class="about-icon-box mx-auto"><i class="fas fa-bullseye"></i></div>
+                                <h5>Our Mission</h5>
+                                <p style="color:var(--text-secondary);font-size:0.9rem;">To make quality computer education accessible and affordable for every student.</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="glass-card text-center">
+                                <div class="about-icon-box mx-auto"><i class="fas fa-eye"></i></div>
+                                <h5>Our Vision</h5>
+                                <p style="color:var(--text-secondary);font-size:0.9rem;">To be the most trusted IT training institute in Uttar Pradesh.</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="glass-card text-center">
+                                <div class="about-icon-box mx-auto"><i class="fas fa-award"></i></div>
+                                <h5>Experience</h5>
+                                <p style="color:var(--text-secondary);font-size:0.9rem;">Years of excellence in computer education and skill development.</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="glass-card text-center">
+                                <div class="about-icon-box mx-auto"><i class="fas fa-users"></i></div>
+                                <h5>Community</h5>
+                                <p style="color:var(--text-secondary);font-size:0.9rem;">500+ happy students placed in top companies across India.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    COUNTER SECTION
+    ============================================ -->
+    <section class="counter-section py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="counter-value" data-target="500">0</div>
+                    <div class="counter-label">+ Students Trained</div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="counter-value" data-target="15">0</div>
+                    <div class="counter-label">+ Expert Courses</div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="counter-value" data-target="100">0</div>
+                    <div class="counter-label">% Placement Help</div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="counter-value" data-target="8">0</div>
+                    <div class="counter-label">+ Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    COURSES SECTION
+    ============================================ -->
+    <section id="courses">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Our <span>Courses</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Comprehensive computer courses designed to boost your career. All courses include practical training & certification.
+            </p>
+            <div class="row g-4" id="coursesContainer">
+                <!-- Courses will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    FEATURES SECTION
+    ============================================ -->
+    <section id="features">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Why <span>Choose Us</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                We provide the best learning environment with modern infrastructure and dedicated support.
+            </p>
+            <div class="row g-4" id="featuresContainer">
+                <!-- Features will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    GALLERY SECTION
+    ============================================ -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Our <span>Gallery</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Take a glimpse into our campus, classrooms, and events.
+            </p>
+            <div class="row g-3" id="galleryContainer">
+                <!-- Gallery will be injected by JS -->
+            </div>
+        </div>
+    </section>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img src="" alt="Gallery Image" id="lightboxImg">
+    </div>
+
+    <!-- ============================================
+    TESTIMONIALS SECTION
+    ============================================ -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Student <span>Testimonials</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Hear what our students have to say about their experience at SIT Institute.
+            </p>
+            <div class="swiper testimonialSwiper" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper" id="testimonialsWrapper">
+                    <!-- Testimonials will be injected by JS -->
+                </div>
+                <div class="swiper-pagination mt-4 position-relative"></div>
+                <div class="swiper-button-prev" style="color:var(--primary-cyan);"></div>
+                <div class="swiper-button-next" style="color:var(--primary-cyan);"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    FAQ SECTION
+    ============================================ -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Frequently <span>Asked Questions</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Got questions? We've got answers. Check out our FAQ below.
+            </p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">What courses does SIT Institute offer?</button></h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">We offer ADCA, O Level, CCC, BCC, Tally Prime, DCA, Typing (Hindi & English), Web Development, and various Programming Language courses.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Do you provide placement assistance?</button></h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Yes! We offer 100% placement assistance to all our students. Our dedicated placement cell helps with resume building, interview preparation, and job referrals.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Where is SIT Institute located?</button></h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">We are located at Gondlapur Chhiri, Bara, Prayagraj, Uttar Pradesh. You can reach us at +91 9026955430 for directions.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">What is the fee structure?</button></h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Our fees are very affordable and vary by course. Please contact us or visit the institute for detailed fee information. We also offer flexible payment options.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    CONTACT SECTION
+    ============================================ -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-divider" data-aos="fade-up"></div>
+            <h2 class="section-title" data-aos="fade-up">Contact <span>Us</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Have a question or want to enroll? Reach out to us — we'd love to hear from you!
+            </p>
+            <div class="row g-4">
+                <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+                    <div class="glass-card h-100">
+                        <h4 class="mb-4">Get In Touch</h4>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <strong>Address:</strong><br>
+                                <span style="color:var(--text-secondary);">Gondlapur Chhiri, Bara<br>Prayagraj, Uttar Pradesh</span>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <strong>Phone:</strong><br>
+                                <a href="tel:+919026955430" style="color:var(--primary-cyan);">+91 9026955430</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <strong>Email:</strong><br>
+                                <span style="color:var(--text-secondary);">info@sitinstitute.com</span>
+                            </div>
+                        </div>
+                        <!-- Google Maps -->
+                        <div class="mt-3" style="border-radius:15px;overflow:hidden;border:1px solid var(--glass-border);">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.5!2d81.9!3d25.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDE4JzAwLjAiTiA4McKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000"
+                            width="100%" height="200" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="SIT Institute Location"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+                    <div class="glass-card">
+                        <h4 class="mb-4">Send Us a Message</h4>
+                        <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name">Your Name *</label>
+                                    <input type="text" id="name" placeholder="Enter your name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email">Your Email *</label>
+                                    <input type="email" id="email" placeholder="Enter your email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="course">Interested Course</label>
+                                    <select id="course" style="background:rgba(17,24,39,0.7);border:1px solid var(--glass-border);color:var(--text-primary);border-radius:10px;padding:14px 18px;width:100%;">
+                                        <option value="">Select a course</option>
+                                        <option value="ADCA">ADCA</option>
+                                        <option value="O Level">O Level</option>
+                                        <option value="CCC">CCC</option>
+                                        <option value="BCC">BCC</option>
+                                        <option value="Tally Prime">Tally Prime</option>
+                                        <option value="DCA">DCA</option>
+                                        <option value="Typing">Typing (Hindi & English)</option>
+                                        <option value="Web Development">Web Development</option>
+                                        <option value="Programming">Programming Languages</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message">Your Message *</label>
+                                    <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-neon w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+    FOOTER
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h4 style="color:var(--primary-cyan);font-weight:700;">SIT <span style="color:#fff;">Institute</span></h4>
+                    <p style="color:var(--text-secondary);font-size:0.9rem;">
+                        Empowering students with quality computer education in Bara, Prayagraj. Join us to build a successful career in IT.
+                    </p>
+                    <div class="footer-social mt-3">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Popular Courses</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#courses">ADCA</a></li>
+                        <li><a href="#courses">O Level</a></li>
+                        <li><a href="#courses">Tally Prime</a></li>
+                        <li><a href="#courses">Web Development</a></li>
+                        <li><a href="#courses">Programming</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <ul class="list-unstyled" style="color:var(--text-secondary);font-size:0.9rem;">
+                        <li><i class="fas fa-map-marker-alt me-2" style="color:var(--primary-cyan);"></i>Gondlapur Chhiri, Bara, Prayagraj, UP</li>
+                        <li><i class="fas fa-phone me-2" style="color:var(--primary-cyan);"></i>+91 9026955430</li>
+                        <li><i class="fas fa-envelope me-2" style="color:var(--primary-cyan);"></i>info@sitinstitute.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr style="border-color:rgba(255,255,255,0.1);margin-top:30px;">
+            <div class="text-center pt-3" style="color:var(--text-secondary);font-size:0.85rem;">
+                &copy; <span id="currentYear"></span> SIT Institute. All rights reserved. | Designed with ❤️ for quality education.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+    ADMISSION ENQUIRY POPUP
+    ============================================ -->
+    <div class="popup-overlay" id="admissionPopup">
+        <div class="popup-box">
+            <button class="popup-close" onclick="closeAdmissionPopup()">&times;</button>
+            <h4 class="mb-3" style="color:var(--primary-cyan);">Admission Enquiry</h4>
+            <form onsubmit="handleAdmissionSubmit(event)">
+                <div class="mb-3">
+                    <input type="text" class="form-control" placeholder="Your Name" required
+                    style="background:rgba(17,24,39,0.7);border:1px solid var(--glass-border);color:#fff;padding:12px;border-radius:10px;">
+                </div>
+                <div class="mb-3">
+                    <input type="tel" class="form-control" placeholder="Phone Number" required
+                    style="background:rgba(17,24,39,0.7);border:1px solid var(--glass-border);color:#fff;padding:12px;border-radius:10px;">
+                </div>
+                <div class="mb-3">
+                    <select class="form-control" style="background:rgba(17,24,39,0.7);border:1px solid var(--glass-border);color:#fff;padding:12px;border-radius:10px;">
+                        <option value="">Select Course</option>
+                        <option>ADCA</option><option>O Level</option><option>CCC</option>
+                        <option>BCC</option><option>Tally Prime</option><option>DCA</option>
+                        <option>Typing</option><option>Web Development</option><option>Programming</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-neon w-100">Submit Enquiry</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================
+    WHATSAPP FLOATING BUTTON
+    ============================================ -->
+    <a href="https://wa.me/919026955430?text=Hello%20SIT%20Institute!%20I%20want%20to%20know%20more%20about%20your%20courses."
+    class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ============================================
+BACK TO TOP BUTTON
+============================================ -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ============================================
+SCRIPTS
+============================================ -->
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js">
+</script>
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+<!-- AOS Animation Library -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+<!-- Swiper Slider -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js">
+</script>
+
+<script>
+    // ============================================
+    // WAIT FOR ALL LIBRARIES TO LOAD
+    // ============================================
+    window.addEventListener('DOMContentLoaded', () => {
+        // Initialize everything after a short delay to ensure all scripts are loaded
+        setTimeout(initAll, 200);
+    });
+
+    function initAll() {
+        initLoadingScreen();
+        initParticles();
+        initCursor();
+        initNavbar();
+        initModeToggle();
+        initTypingAnimation();
+        initCourses();
+        initFeatures();
+        initGallery();
+        initLightbox();
+        initTestimonials();
+        initSwiper();
+        initCounters();
+        initBackToTop();
+        initAOS();
+        updateYear();
+        initSmoothScroll();
+    }
+
+    // ============================================
+    // LOADING SCREEN
+    // ============================================
+    function initLoadingScreen() {
+        const loadingScreen = document.getElementById('loading-screen');
+        if (loadingScreen) {
+            setTimeout(() => {
+                loadingScreen.classList.add('hidden');
+                setTimeout(() => {
+                    if (loadingScreen.parentNode) loadingScreen.style.display = 'none';
+                }, 600);
+            }, 1500);
+        }
+    }
+
+    // ============================================
+    // PARTICLES.JS
+    // ============================================
+    function initParticles() {
+        if (typeof particlesJS !== 'undefined' && document.getElementById('particles-js')) {
+            particlesJS('particles-js', {
+                particles: {
+                    number: { value: 50, density: { enable: true, value_area: 800 } },
+                    color: { value: '#00E5FF' },
+                    shape: { type: 'circle' },
+                    opacity: { value: 0.3, random: true },
+                    size: { value: 2.5, random: true },
+                    line_linked: {
+                        enable: true,
+                        distance: 150,
+                        color: '#00E5FF',
+                        opacity: 0.15,
+                        width: 1
+                    },
+                    move: {
+                        enable: true,
+                        speed: 1.5,
+                        direction: 'none',
+                        random: true,
+                        straight: false,
+                        out_mode: 'out'
+                    }
+                },
+                interactivity: {
+                    detect_on: 'canvas',
+                    events: {
+                        onhover: { enable: true, mode: 'grab' },
+                        onclick: { enable: true, mode: 'push' }
+                    },
+                    modes: {
+                        grab: { distance: 180, line_linked: { opacity: 0.5 } },
+                        push: { particles_nb: 3 }
+                    }
+                },
+                retina_detect: true
+            });
+        }
+    }
+
+    // ============================================
+    // CUSTOM CURSOR
+    // ============================================
+    function initCursor() {
+        const dot = document.getElementById('cursorDot');
+        const outline = document.getElementById('cursorOutline');
+        if (!dot || !outline) return;
+        if (window.innerWidth <= 576) {
+            dot.style.display = 'none';
+            outline.style.display = 'none';
+            document.body.style.cursor = 'auto';
+            return;
+        }
+        let mouseX = 0,
+            mouseY = 0;
+        let dotX = 0,
+            dotY = 0;
+        let outlineX = 0,
+            outlineY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            dot.style.left = mouseX - 5 + 'px';
+            dot.style.top = mouseY - 5 + 'px';
+        });
+
+        function animateCursor() {
+            outlineX += (mouseX - outlineX) * 0.15;
+            outlineY += (mouseY - outlineY) * 0.15;
+            outline.style.left = outlineX - 18 + 'px';
+            outline.style.top = outlineY - 18 + 'px';
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        const hoverElements = document.querySelectorAll(
+            'a, button, .btn-neon, .btn-outline-neon, .gallery-item, .course-card, .glass-card, .feature-card, .mode-toggle, .whatsapp-float, .back-to-top, .navbar-toggler, .popup-close, .lightbox-close, select, input, textarea, .accordion-button'
+            );
+        hoverElements.forEach(el => {
+            el.addEventListener('mouseenter', () => outline.classList.add('cursor-hover'));
+            el.addEventListener('mouseleave', () => outline.classList.remove('cursor-hover'));
+        });
+    }
+
+    // ============================================
+    // NAVBAR SCROLL EFFECT
+    // ============================================
+    function initNavbar() {
+        const navbar = document.getElementById('navbar');
+        if (!navbar) return;
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        // Active nav link update
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    }
+
+    // ============================================
+    // DARK/LIGHT MODE TOGGLE
+    // ============================================
+    function initModeToggle() {
+        const toggle = document.getElementById('modeToggle');
+        if (!toggle) return;
+        const icon = toggle.querySelector('i');
+        toggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            if (document.body.classList.contains('light-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('sitTheme', 'light');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.setItem('sitTheme', 'dark');
+            }
+        });
+        // Load saved theme
+        if (localStorage.getItem('sitTheme') === 'light') {
+            document.body.classList.add('light-mode');
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+        }
+    }
+
+    // ============================================
+    // TYPING ANIMATION
+    // ============================================
+    function initTypingAnimation() {
+        const span = document.getElementById('typingSpan');
+        if (!span) return;
+        const phrases = [
+            'Build Your Digital Future',
+            'Learn From Expert Teachers',
+            'Get 100% Placement Assistance',
+            'Master Computer Skills',
+            'Join the Best Institute in Prayagraj'
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typeSpeed = 80;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            if (isDeleting) {
+                span.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+                typeSpeed = 40;
+            } else {
+                span.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+                typeSpeed = 80;
+            }
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+            setTimeout(type, typeSpeed);
+        }
+        type();
+    }
+
+    // ============================================
+    // COURSES DATA & RENDER
+    // ============================================
+    function initCourses() {
+        const container = document.getElementById('coursesContainer');
+        if (!container) return;
+        const courses = [
+            { icon: 'fa-laptop-code', name: 'ADCA', desc: 'Advanced Diploma in Computer Applications. Comprehensive IT training covering MS Office, Internet, Tally & more.',
+                duration: '12 Months', fees: 'Affordable' },
+            { icon: 'fa-graduation-cap', name: 'O Level', desc: 'NIELIT certified course. Equivalent to DOEACC O Level. Covers IT fundamentals & programming basics.',
+                duration: '12 Months', fees: 'Govt. Approved' },
+            { icon: 'fa-file-alt', name: 'CCC', desc: 'Course on Computer Concepts. Basic computer literacy course recognized by NIELIT for government jobs.',
+                duration: '3 Months', fees: 'Low Cost' },
+            { icon: 'fa-desktop', name: 'BCC', desc: 'Basic Computer Course. Perfect for beginners to learn fundamental computer operations & internet usage.',
+                duration: '3 Months', fees: 'Budget Friendly' },
+            { icon: 'fa-calculator', name: 'Tally Prime', desc: 'Complete accounting & GST course using Tally Prime. Essential for commerce & finance careers.',
+                duration: '6 Months', fees: 'Value Pack' },
+            { icon: 'fa-certificate', name: 'DCA', desc: 'Diploma in Computer Applications. Covers programming, databases, and office automation tools.',
+                duration: '6 Months', fees: 'Moderate' },
+            { icon: 'fa-keyboard', name: 'Typing', desc: 'Hindi & English typing course. Improve speed & accuracy with professional typing techniques.',
+                duration: '3 Months', fees: 'Low Cost' },
+            { icon: 'fa-globe', name: 'Web Development', desc: 'Learn HTML, CSS, JavaScript, Bootstrap & more. Build responsive websites from scratch.',
+                duration: '6 Months', fees: 'Career Oriented' },
+            { icon: 'fa-code', name: 'Programming', desc: 'Learn C, C++, Python, Java. Master programming logic & software development fundamentals.',
+                duration: '6 Months', fees: 'Skill Based' },
+        ];
+        container.innerHTML = courses.map((c, i) => `
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="${i * 80}">
+              <div class="course-card">
+                <div class="course-icon"><i class="fas ${c.icon}"></i></div>
+                <h5>${c.name}</h5>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">${c.desc}</p>
+                <span class="course-duration"><i class="far fa-clock me-1"></i>${c.duration}</span>
+                <div class="course-fees">💰 ${c.fees}</div>
+                <button class="btn-neon mt-2" style="padding:8px 20px;font-size:0.8rem;" onclick="openAdmissionPopup()">Enquire Now</button>
+              </div>
+            </div>
+          `).join('');
+    }
+
+    // ============================================
+    // FEATURES DATA & RENDER
+    // ============================================
+    function initFeatures() {
+        const container = document.getElementById('featuresContainer');
+        if (!container) return;
+        const features = [
+            { icon: 'fa-chalkboard-teacher', title: 'Experienced Teachers',
+            desc: 'Learn from highly qualified and industry-experienced faculty.' },
+            { icon: 'fa-tv', title: 'Smart Classes', desc: 'Digital classrooms equipped with projectors & smart boards.' },
+            { icon: 'fa-flask', title: 'Practical Training',
+                desc: 'Hands-on practical sessions on real-world projects & assignments.' },
+            { icon: 'fa-briefcase', title: 'Placement Assistance',
+            desc: 'Dedicated placement cell for resume building & job referrals.' },
+            { icon: 'fa-scroll', title: 'Certificate Courses',
+            desc: 'All courses include recognized certification upon completion.' },
+            { icon: 'fa-indian-rupee-sign', title: 'Affordable Fees',
+            desc: 'Quality education at pocket-friendly prices with flexible payment options.' },
+        ];
+        container.innerHTML = features.map((f, i) => `
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="${i * 100}">
+              <div class="feature-card">
+                <div class="feature-icon"><i class="fas ${f.icon}"></i></div>
+                <h5>${f.title}</h5>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">${f.desc}</p>
+              </div>
+            </div>
+          `).join('');
+    }
+
+    // ============================================
+    // GALLERY DATA & RENDER
+    // ============================================
+    function initGallery() {
+        const container = document.getElementById('galleryContainer');
+        if (!container) return;
+        // Using placeholder images with themed colors
+        const galleryImages = [
+            { src: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=500&h=350&fit=crop',
+                alt: 'Smart Classroom' },
+            { src: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=350&fit=crop',
+                alt: 'Computer Lab' },
+            { src: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&h=350&fit=crop',
+                alt: 'Students Working' },
+            { src: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&h=350&fit=crop',
+            alt: 'Training Session' },
+            { src: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&h=350&fit=crop',
+                alt: 'Library' },
+            { src: 'https://images.unsplash.com/photo-1562774053-701939374585?w=500&h=350&fit=crop',
+                alt: 'Campus Building' },
+        ];
+        container.innerHTML = galleryImages.map((img, i) => `
+            <div class="col-6 col-md-4" data-aos="fade-up" data-aos-delay="${i * 100}">
+              <div class="gallery-item" onclick="openLightbox('${img.src}')">
+                <img src="${img.src}" alt="${img.alt}" loading="lazy">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+              </div>
+            </div>
+          `).join('');
+    }
+
+    // ============================================
+    // LIGHTBOX
+    // ============================================
+    function initLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        const closeBtn = document.getElementById('lightboxClose');
+        if (!lightbox || !closeBtn) return;
+        closeBtn.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeLightbox();
+        });
+    }
+
+    function openLightbox(src) {
+        const lightbox = document.getElementById('lightbox');
+        const img = document.getElementById('lightboxImg');
+        if (lightbox && img) {
+            img.src = src;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+    }
+
+    function closeLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        if (lightbox) {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    }
+
+    // ============================================
+    // TESTIMONIALS DATA & RENDER
+    // ============================================
+    function initTestimonials() {
+        const wrapper = document.getElementById('testimonialsWrapper');
+        if (!wrapper) return;
+        const testimonials = [
+            { initials: 'RS', name: 'Rahul Sharma', course: 'ADCA',
+                text: 'SIT Institute provided me with excellent computer training. The faculty is very supportive and the smart classes make learning easy. Highly recommended!' },
+            { initials: 'PK', name: 'Priya Kumari', course: 'Tally Prime',
+                text: 'I completed my Tally Prime course here and got placed within a month. The practical training helped me gain real confidence in accounting.' },
+            { initials: 'AV', name: 'Amit Verma', course: 'Web Development',
+                text: 'The web development course is top-notch. I learned HTML, CSS, JavaScript and built my own portfolio website during the course.' },
+            { initials: 'SD', name: 'Sneha Dubey', course: 'O Level',
+                text: 'Cleared my O Level exam with good marks thanks to the dedicated teachers at SIT. The study material and mock tests were very helpful.' },
+            { initials: 'VY', name: 'Vikas Yadav', course: 'Programming',
+                text: 'From zero coding knowledge to building Python applications — SIT made it possible. The practical approach is what sets them apart.' },
+        ];
+        wrapper.innerHTML = testimonials.map(t => `
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-avatar">${t.initials}</div>
+                <h6>${t.name}</h6>
+                <small style="color:var(--primary-cyan);">${t.course}</small>
+                <div class="testimonial-stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+                <p style="color:var(--text-secondary);font-style:italic;">"${t.text}"</p>
+              </div>
+            </div>
+          `).join('');
+    }
+
+    // ============================================
+    // SWIPER INITIALIZATION
+    // ============================================
+    function initSwiper() {
+        if (typeof Swiper !== 'undefined' && document.querySelector('.testimonialSwiper')) {
+            new Swiper('.testimonialSwiper', {
+                slidesPerView: 1,
+                spaceBetween: 20,
+                loop: true,
+                autoplay: { delay: 3500, disableOnInteraction: false },
+                pagination: { el: '.swiper-pagination', clickable: true },
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    768: { slidesPerView: 2 },
+                    1024: { slidesPerView: 3 },
+                },
+            });
+        }
+    }
+
+    // ============================================
+    // ANIMATED COUNTERS
+    // ============================================
+    function initCounters() {
+        const counterValues = document.querySelectorAll('.counter-value');
+        if (!counterValues.length) return;
+        const observerOptions = { threshold: 0.5 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseInt(el.getAttribute('data-target'));
+                    const duration = 2000;
+                    const startTime = performance.now();
+                    const startVal = 0;
+
+                    function updateCounter(currentTime) {
+                        const elapsed = currentTime - startTime;
+                        const progress = Math.min(elapsed / duration, 1);
+                        const eased = 1 - Math.pow(1 - progress, 4);
+                        el.textContent = Math.floor(startVal + (target - startVal) * eased) + '+';
+                        if (progress < 1) {
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            el.textContent = target + '+';
+                        }
+                    }
+                    requestAnimationFrame(updateCounter);
+                    observer.unobserve(el);
+                }
+            });
+        }, observerOptions);
+        counterValues.forEach(el => observer.observe(el));
+    }
+
+    // ============================================
+    // BACK TO TOP BUTTON
+    // ============================================
+    function initBackToTop() {
+        const btn = document.getElementById('backToTop');
+        if (!btn) return;
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        });
+        btn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    }
+
+    // ============================================
+    // AOS INITIALIZATION
+    // ============================================
+    function initAOS() {
+        if (typeof AOS !== 'undefined') {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-out-cubic',
+                once: true,
+                offset: 50,
+            });
+        }
+    }
+
+    // ============================================
+    // UPDATE FOOTER YEAR
+    // ============================================
+    function updateYear() {
+        const yearEl = document.getElementById('currentYear');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+    }
+
+    // ============================================
+    // SMOOTH SCROLL FOR NAV LINKS
+    // ============================================
+    function initSmoothScroll() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu
+                    const navCollapse = document.getElementById('mainNav');
+                    if (navCollapse && navCollapse.classList.contains('show')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navCollapse);
+                        if (bsCollapse) bsCollapse.hide();
+                    }
+                }
+            });
+        });
+    }
+
+    // ============================================
+    // ADMISSION POPUP
+    // ============================================
+    function openAdmissionPopup() {
+        const popup = document.getElementById('admissionPopup');
+        if (popup) {
+            popup.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+    }
+
+    function closeAdmissionPopup() {
+        const popup = document.getElementById('admissionPopup');
+        if (popup) {
+            popup.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    }
+    // Close popup on overlay click
+    document.addEventListener('click', function(e) {
+        const popup = document.getElementById('admissionPopup');
+        if (popup && e.target === popup) {
+            closeAdmissionPopup();
+        }
+    });
+    // Close popup on Escape
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeAdmissionPopup();
+    });
+
+    function handleAdmissionSubmit(e) {
+        e.preventDefault();
+        alert('✅ Thank you for your enquiry! Our team will contact you shortly at the provided phone number.');
+        closeAdmissionPopup();
+        e.target.reset();
+    }
+
+    // ============================================
+    // CONTACT FORM SUBMISSION
+    // ============================================
+    function handleContactSubmit(e) {
+        e.preventDefault();
+        const name = document.getElementById('name')?.value || '';
+        alert(`✅ Thank you, ${name}! Your message has been received. We'll get back to you soon.`);
+        e.target.reset();
+    }
+
+    // ============================================
+    // DOWNLOAD BROCHURE
+    // ============================================
+    function downloadBrochure() {
+        alert(
+            '📄 Brochure download initiated! The brochure will be available shortly. You can also visit our institute to collect a printed copy.');
+    }
+
+    // ============================================
+    // RE-INITIALIZE AOS AFTER DYNAMIC CONTENT
+    // ============================================
+    window.addEventListener('load', () => {
+        if (typeof AOS !== 'undefined') {
+            setTimeout(() => AOS.refresh(), 500);
+        }
+    });
+</script>
+</body>
+</html>
